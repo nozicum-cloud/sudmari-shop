@@ -5,6 +5,7 @@
 // ==================================
 
 const tg = window.Telegram?.WebApp;
+alert("Telegram WebApp: " + (tg ? "ПОДКЛЮЧЕН" : "НЕ ПОДКЛЮЧЕН"));
 
 if (tg) {
     tg.ready();
