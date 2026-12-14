@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUDMARI SHOP</title>
+
+    <!-- Подключение Telegram Mini App -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <!-- Подключение дизайна -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🔋 SUDMARI SHOP</h1>
+        <p>Магазин аккумуляторов</p>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h2>Добро пожаловать!</h2>
+            <p>Найдите аккумулятор для своего устройства</p>
+        </section>
+
+        <section class="search">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Поиск аккумулятора..."
+            >
+        </section>
+
+        <section>
+            <h2>Наш каталог</h2>
+
+            <div id="catalog" class="catalog">
+                <!-- Здесь будут товары -->
+            </div>
+        </section>
+
+        <section class="cart">
+            <h2>🛒 Корзина</h2>
+
+            <div id="cartItems">
+                Корзина пока пустая
+            </div>
+
+            <h3>
+                Итого: <span id="total">0 €</span>
+            </h3>
+
+            <button id="orderButton">
+                Оформить заказ
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 SUDMARI SHOP
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
