@@ -254,3 +254,5 @@ orderButton.addEventListener("click", () => {
 // Запуск
 renderCatalog(products);
 renderCart();
+
+
